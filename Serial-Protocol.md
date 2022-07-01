@@ -1,19 +1,26 @@
-# Parameter
+Inhalt
+=============================================
 
-* Temper atur
+## Parameter
+
+* Temperatur
 * Luftfeuchte
 * Luftdruck
+
+# Sonstiges
+Informationen zum Sketch/Projekt sollen auch ausgegeben werden
 
 # Zeitlicher Ablauf
 
 ## Zeitgesteuert 
 
+In definierten Intervallen schreibt [[WeatherNode]] selbst auf die Ausgabe.
+
 ## Pull
 
-Mittelwerte in der Zwischenzeit berechnen
+Nur nach dem Erhalt eines Signals wird auf die Ausgabe geschrieben.
 
-# Sonstiges
-Informationen zum Sketch/Projekt sollen auch ausgegeben werden
+# Datenformat
 
-# JSON
+## JSON
 Die Ausgabe kann als [[JSON]] formatiert sein.
