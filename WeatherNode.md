@@ -1,0 +1,1 @@
+Ein [[Device]] welches Informationen über [[Temperatur]], [[Luftfeuchte]] oder [[Luftdruck]] übermitteln kann.
