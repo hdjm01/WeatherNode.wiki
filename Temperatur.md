@@ -1,0 +1,1 @@
+Bisher wird die Temperatur nur in Celsisus ausgegeben.
