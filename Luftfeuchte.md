@@ -1,0 +1,1 @@
+Die Luftfeuchte wird über einen BME280 erfasst und ausgegeben.
