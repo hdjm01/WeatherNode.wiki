@@ -1,6 +1,6 @@
     {
 	"name": "WeatherNode",
-	"BME280": {
+	    "BME280": {
 		"Temperatur": {
 			"value": "29.45",
 			"unit": "°C"
@@ -13,5 +13,5 @@
 			"value": "996.43",
 			"unit": "hPa"
 		}
-	}
+	   }
     }
